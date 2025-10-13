@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# Python cache/artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets
+*.env
+*.pem
+*.key
+
+# Big data/outputs (optional; tweak for your project)
+data/raw/
+data/tmp/
+outputs/
+'@ | Out-File -Encoding utf8 .gitignore

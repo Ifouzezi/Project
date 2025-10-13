@@ -1,0 +1,11 @@
+id,setting,resampling,feature_method,model,xai,scaler,seed_start,n_repeats,cv,k
+1,WPDP,none,none,rf,shap,standard,0,10,kfold,5
+2,WPDP,smote,none,rf,shap,standard,0,10,kfold,5
+3,WPDP,none,none,svm,shap,standard,0,10,kfold,5
+4,WPDP,smote,none,svm,shap,standard,0,10,kfold,5
+5,WPDP,none,filter,rf,shap,standard,0,10,kfold,5
+6,WPDP,smote,filter,rf,shap,standard,0,10,kfold,5
+7,WPDP,none,filter,svm,shap,standard,0,10,kfold,5
+8,WPDP,smote,filter,svm,shap,standard,0,10,kfold,5
+9,WPDP,none,none,lr,shap,standard,0,10,kfold,5
+10,WPDP,smote,none,lr,shap,standard,0,10,kfold,5

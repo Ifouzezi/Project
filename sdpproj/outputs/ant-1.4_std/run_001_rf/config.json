@@ -1,0 +1,19 @@
+{
+  "dataset": "ant-1.4_std",
+  "id": 1,
+  "setting": "WPDP",
+  "resampling": "none",
+  "feature_method": "none",
+  "model": "rf",
+  "xai": "shap",
+  "scaler": "standard",
+  "MCC": "0.192 \u00b1 0.163",
+  "AUC": "0.691 \u00b1 0.088",
+  "F1": "0.279 \u00b1 0.138",
+  "GMean": "0.415 \u00b1 0.147",
+  "TrainTime(s)": "0.320 \u00b1 0.027",
+  "Latency(s/sample)": "0.000 \u00b1 0.000",
+  "n_repeats": 10,
+  "cv": "kfold",
+  "k": 5
+}

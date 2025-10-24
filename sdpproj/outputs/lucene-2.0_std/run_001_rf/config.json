@@ -1,0 +1,19 @@
+{
+  "dataset": "lucene-2.0_std",
+  "id": 1,
+  "setting": "WPDP",
+  "resampling": "none",
+  "feature_method": "none",
+  "model": "rf",
+  "xai": "shap",
+  "scaler": "standard",
+  "MCC": "0.351 \u00b1 0.142",
+  "AUC": "0.743 \u00b1 0.070",
+  "F1": "0.640 \u00b1 0.077",
+  "GMean": "0.667 \u00b1 0.070",
+  "TrainTime(s)": "0.313 \u00b1 0.013",
+  "Latency(s/sample)": "0.000 \u00b1 0.000",
+  "n_repeats": 10,
+  "cv": "kfold",
+  "k": 5
+}

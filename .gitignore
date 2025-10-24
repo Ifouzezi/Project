@@ -22,5 +22,4 @@ Thumbs.db
 # Big data/outputs (optional; tweak for your project)
 data/raw/
 data/tmp/
-outputs/
 '@ | Out-File -Encoding utf8 .gitignore

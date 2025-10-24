@@ -1,0 +1,9 @@
+metric,comparison,n_blocks,k_alternatives,chi2,p_value,alternatives,mean_ranks,setting,resampling,feature_method
+MCC,model,50,3,39.039999999999964,3.3309776082101705e-09,lr;rf;svm,lr:1.680;rf:1.600;svm:2.720,WPDP,none,none
+AUC,model,50,3,66.03999999999996,4.566634018517661e-15,lr;rf;svm,lr:1.700;rf:1.380;svm:2.920,WPDP,none,none
+F1,model,50,3,40.84000000000003,1.3542744327735176e-09,lr;rf;svm,lr:1.780;rf:1.500;svm:2.720,WPDP,none,none
+GMean,model,50,3,30.039999999999964,2.998450487173528e-07,lr;rf;svm,lr:1.800;rf:1.580;svm:2.620,WPDP,none,none
+MCC,model,50,3,65.15999999999997,7.0906456048517795e-15,lr;rf;svm,lr:1.760;rf:1.340;svm:2.900,WPDP,smote,none
+AUC,model,50,3,79.96000000000004,4.334176704156773e-18,lr;rf;svm,lr:1.900;rf:1.160;svm:2.940,WPDP,smote,none
+F1,model,50,3,66.51999999999998,3.592241550260275e-15,lr;rf;svm,lr:1.580;rf:1.480;svm:2.940,WPDP,smote,none
+GMean,model,50,3,81.12,2.4266984570632326e-18,lr;rf;svm,lr:1.120;rf:1.960;svm:2.920,WPDP,smote,none

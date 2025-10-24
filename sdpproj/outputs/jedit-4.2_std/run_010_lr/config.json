@@ -1,0 +1,19 @@
+{
+  "dataset": "jedit-4.2_std",
+  "id": 10,
+  "setting": "WPDP",
+  "resampling": "smote",
+  "feature_method": "none",
+  "model": "lr",
+  "xai": "shap",
+  "scaler": "standard",
+  "MCC": "0.381 \u00b1 0.114",
+  "AUC": "0.822 \u00b1 0.058",
+  "F1": "0.462 \u00b1 0.091",
+  "GMean": "0.732 \u00b1 0.084",
+  "TrainTime(s)": "0.012 \u00b1 0.007",
+  "Latency(s/sample)": "0.000 \u00b1 0.000",
+  "n_repeats": 10,
+  "cv": "kfold",
+  "k": 5
+}

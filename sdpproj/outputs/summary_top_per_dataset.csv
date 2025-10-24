@@ -1,0 +1,13 @@
+dataset,model,resampling,feature_method,MCC_mean,AUC_mean,TrainTime(s)_mean
+ant-1.4_std,lr,smote,none,0.285,0.7,0.011
+ant-1.5_std,svm,none,none,0.422,0.753,0.011
+ant-1.6_std,rf,smote,filter,0.509,0.834,0.477
+ivy-1.1_std,lr,none,none,0.433,0.761,0.007
+ivy-1.4_std,lr,none,none,0.152,0.636,0.008
+ivy-2.0_std,rf,smote,filter,0.29,0.773,0.453
+jedit-4.0_std,rf,none,filter,0.451,0.808,0.34
+jedit-4.1_std,rf,smote,none,0.509,0.84,0.415
+jedit-4.2_std,lr,none,none,0.387,0.841,0.01
+lucene-2.0_std,lr,none,none,0.394,0.762,0.009
+lucene-2.2_std,rf,none,none,0.213,0.675,0.354
+lucene-2.4_std,rf,none,none,0.42,0.786,0.37

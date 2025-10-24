@@ -1,0 +1,19 @@
+{
+  "dataset": "ivy-1.4_std",
+  "id": 2,
+  "setting": "WPDP",
+  "resampling": "smote",
+  "feature_method": "none",
+  "model": "rf",
+  "xai": "shap",
+  "scaler": "standard",
+  "MCC": "0.010 \u00b1 0.145",
+  "AUC": "0.622 \u00b1 0.124",
+  "F1": "0.067 \u00b1 0.132",
+  "GMean": "0.119 \u00b1 0.227",
+  "TrainTime(s)": "0.478 \u00b1 0.062",
+  "Latency(s/sample)": "0.000 \u00b1 0.000",
+  "n_repeats": 10,
+  "cv": "kfold",
+  "k": 5
+}

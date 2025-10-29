@@ -1,0 +1,19 @@
+{
+  "dataset": "jdt_std",
+  "id": 2,
+  "setting": "WPDP",
+  "resampling": "smote",
+  "feature_method": "none",
+  "model": "rf",
+  "xai": "shap",
+  "scaler": "standard",
+  "MCC": "0.443 \u00b1 0.060",
+  "AUC": "0.825 \u00b1 0.027",
+  "F1": "0.560 \u00b1 0.050",
+  "GMean": "0.712 \u00b1 0.046",
+  "TrainTime(s)": "0.979 \u00b1 0.129",
+  "Latency(s/sample)": "0.000 \u00b1 0.000",
+  "n_repeats": 10,
+  "cv": "kfold",
+  "k": 5
+}
